@@ -86,13 +86,13 @@ def conversores():
             
             case "7":
                 c = float(input("Insira o valor em Celsius que deseja saber em RØmer: "))
-                resultado = KpC(c)
+                resultado = CpR(c)
                 print(f"O valor em Celsius é {resultado} Rø")
                 return
             
             case "8":
                 r = float(input("Insira o valor em Romer que deseja saber em Celsius: "))
-                resultado = KpC(r)
+                resultado = RpC(r)
                 print(f"O valor em Celcius é {resultado} °C")
                 return
             
