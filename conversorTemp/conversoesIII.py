@@ -1,11 +1,3 @@
-def FpK(f):
-    k = (f - 32) *- 5/9 + 273.15
-    return k
-
-def KpF(k):
-    f = (k - 273.15) * 9/5 + 32
-    return f
-
 def KpC(k):
     c = k - 273.15
     return c
@@ -30,9 +22,7 @@ def conversores():
         print("2 - Celsius para Kelvin")
         print("3 - Fahrenheit para Celsius")
         print("4 - Kelvin para Celsius")
-        print("5 - Kelvin para Fahrenheit")
-        print("6 - Fahrenheit para Kelvin")
-        print("7 - Sair")
+        print("5 - Sair")
         
         op = input("\nQual opção deseja? ")
         
@@ -63,18 +53,6 @@ def conversores():
                 return
             
             case "5":
-                k = float(input("Insira o valor em Kelvin que deseja saber em Fahrenheit: "))
-                resultado = KpF(k)
-                print(f"O valor em Celsius é {resultado} °F")
-                return
-            
-            case "6":
-                k = float(input("Insira o valor em Kelvin que deseja saber em Celsius: "))
-                resultado = KpC(k)
-                print(f"O valor em Celsius é {resultado} °C")
-                return
-            
-            case "7":
                 exit()
             
             case _:
