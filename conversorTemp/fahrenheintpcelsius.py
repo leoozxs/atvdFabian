@@ -17,7 +17,7 @@ def conversores():
         op = input("Qual opção deseja? ")
         
         match(op):
-    
+            
             case "1":
                 c = float(input("Insira o valor em Celsius que deseja saber em Fahrenheit: "))
                 resultado = CpF(c)
