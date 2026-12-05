@@ -45,3 +45,19 @@ def FpC(f):
 def CpF(c):
     f = (c * 9 / 5) + 32
     return f
+
+def RmpC(rm):
+    c = rm * 1.25
+    return c
+
+def CpRm(c):
+    rm = c * 0.8
+    return rm
+
+def RkpC(rk):
+    c = (rk - 491.67) * 5 / 9
+    return c
+
+def CpRk(c):
+    rk = (c * 9 / 5) + 491.67
+    return rk
