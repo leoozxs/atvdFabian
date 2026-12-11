@@ -112,15 +112,16 @@ def conversores():
                 return
             
             case "15":
-                c = float(input("Insira o valor em Celsius que deseja saber em Rakine: "))
-                resultado = conv.CpRk(c)
-                print(f"O valor em Rakine é {resultado}")
+                c = float(input("Insira o valor em Celcius que deseja saber em Réaumur: "))
+                resultado = conv.CpRm(c)
+                print(f"O valor em Réaumur é {resultado}")
                 return
             
             case "16":
-                r = float(input("Insira o valor em Rakine que deseja saber em Celsius: "))
-                resultado = conv.RkpC(r)
+                r = float(input("Insira o valor em Réaumur que deseja saber em Celsius: "))
+                resultado = conv.RmpC(r)
                 print(f"O valor em Celcius é {resultado} °C")
+                return
                 return
             
             case "17":  
