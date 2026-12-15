@@ -31,6 +31,3 @@ while True:
         print("Valor inválido!!")
         continue
         
-        
-        
-    
